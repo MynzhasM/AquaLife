@@ -35,6 +35,14 @@ public class AquaShopManager : MonoBehaviour
         SetMessage("Choose a fish capsule.");
     }
 
+    void Update()
+    {
+        if (shopCanvas != null && shopCanvas.activeSelf && Input.GetKeyDown(KeyCode.Escape))
+        {
+            CloseShop();
+        }
+    }
+
     public void OpenShop()
     {
         shopCanvas.SetActive(true);

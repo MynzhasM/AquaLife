@@ -40,6 +40,11 @@ public class CareMonitorManager : MonoBehaviour
         if (monitorCanvas != null && monitorCanvas.activeSelf)
         {
             UpdateMonitor();
+
+            if (Input.GetKeyDown(KeyCode.Escape))
+            {
+                CloseMonitor();
+            }
         }
     }
 
